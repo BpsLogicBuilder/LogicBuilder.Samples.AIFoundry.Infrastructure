@@ -24,6 +24,13 @@ param modelDeployments array = [
     raiPolicyName: 'Microsoft.DefaultV2'
     versionUpgradeOption: 'OnceNewDefaultVersionAvailable'
   }
+  {
+    name: 'gpt-5-mini'
+    model: { format: 'OpenAI', name: 'gpt-5-mini', version: '2025-08-07' }
+    sku: { name: 'GlobalStandard', capacity: 100 }
+    raiPolicyName: 'Microsoft.DefaultV2'
+    versionUpgradeOption: 'OnceNewDefaultVersionAvailable'
+  }
 ]
 
 module infrastructure './resources.bicep' = {

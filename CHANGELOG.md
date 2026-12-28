@@ -1,3 +1,4 @@
+* 2026-12-28 - AB#297: Add gpt-5-mini to model deployments.
 * 2026-12-17 - AB#292: Add reusable deployment workflow.
 * 2026-10-12 - AB#233: Fix blob upload path and define variables in run block.
 * 2026-10-12 - AB#233: Fix deployment path errors.
