@@ -246,6 +246,7 @@ module searchServiceToFoundryRoleAssignment './assign-foundry-access-to-search-s
 module principalIdsToFoundryProjectRoleAssignment './assign-foundry-project-read-access-to-principal-ids.bicep' = {
   name: 'foundry-project-role-assignment'
   params: {
+    foundryAccountResourceName: foundryAccountResourceName
     foundryProjectResourceName: foundryProjectName
     principalIds: [foundryProject.identity.principalId!]
   }
