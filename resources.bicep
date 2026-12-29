@@ -243,6 +243,14 @@ module searchServiceToFoundryRoleAssignment './assign-foundry-access-to-search-s
   dependsOn: [foundryProject]
 }
 
+module principalIdsToFoundryProjectRoleAssignment './assign-foundry-project-read-access-to-principal-ids.bicep' = {
+  name: 'foundry-project-role-assignment'
+  params: {
+    foundryProjectResourceName: foundryProjectName
+    principalIds: [foundryProject.identity.principalId!]
+  }
+}
+
 module functionApp 'br/public:avm/res/web/site:0.24.0' = {
   name: 'function-app'
   params: {
